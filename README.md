@@ -81,7 +81,6 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=GopireddyRethvikreddy&color=6c8cff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6c8cff,100:22d3ee&height=120&section=footer" width="100%"/>
 
